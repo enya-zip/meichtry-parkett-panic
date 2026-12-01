@@ -1,0 +1,1291 @@
+{
+  "updatedAt": "2026-11-13T17:20:44.113640+00:00",
+  "overhauledAndPubliclyTested": [
+    "bau",
+    "shift",
+    "crew",
+    "switch",
+    "lonzacrew",
+    "bankshot",
+    "squad",
+    "air",
+    "meichtry",
+    "kauwerk",
+    "bell",
+    "wallis",
+    "saastal",
+    "gondola",
+    "night",
+    "holz",
+    "cellar",
+    "cork",
+    "signal",
+    "enbag",
+    "leuk",
+    "crewwork",
+    "bringhen",
+    "gletschi",
+    "ttm"
+  ],
+  "verifiedCount": 25,
+  "rebuiltDeployBlocked": [
+    "gornergrat-track-drop",
+    "sion-rebound"
+  ],
+  "notYetOverhauled": 0,
+  "excludedUnchanged": [
+    "iischi-party",
+    "pauer-am-haken",
+    "ab-ins-spa-alpen-resort",
+    "gattlen-flow",
+    "novoglace-cool-bleiben",
+    "schnyzdaer-aection",
+    "fux-zapft"
+  ],
+  "testScope": "Headless Chromium mobile emulation390x844 and320x568; actual input and rounds, server score persistence and separate context. No native iOS Safari/Android Chrome hardware tests.",
+  "tests": {
+    "bau": {
+      "public": true,
+      "errors": [],
+      "secondSessionVisible": true,
+      "qaRecords": "1\nPrüflauf 13.11.2026\n4 Etagen · 13.11.2026\n709\n2\nPrüflauf 13.11.2026\n4 Etagen · 13.11.2026\n681",
+      "settingsPersist": true,
+      "smallMenuOverflow": false,
+      "liveBoardEmpty": true,
+      "engines": [
+        "Chromium mobile emulation"
+      ],
+      "unavailable": [
+        "iOS Safari physical device",
+        "Android Chrome physical device",
+        "WebKit"
+      ]
+    },
+    "shift": {
+      "testedAt": "2026-11-13T09:52:19.464Z",
+      "errors": [],
+      "missing": [],
+      "score": "2'380",
+      "name": "QA-Schicht-37018",
+      "training": true,
+      "pauseResume": true,
+      "saveFailureRetry": true,
+      "crossSessionBoard": true,
+      "normalBoard": {
+        "season": "Shift Happens · 2026",
+        "records": []
+      }
+    },
+    "crew": {
+      "testedAt": "2026-11-13T09:56:00.162Z",
+      "errors": [],
+      "missing": [],
+      "score": "100",
+      "name": "QA-Crew-53096",
+      "pauseFrozen": true,
+      "twoRounds": true,
+      "retrySaving": true,
+      "crossSessionBoard": true,
+      "settings": [
+        [
+          "music",
+          "false"
+        ],
+        [
+          "sfx",
+          "false"
+        ],
+        [
+          "reduced",
+          "true"
+        ]
+      ],
+      "bounds": {
+        "w": 320,
+        "sw": 320,
+        "h": 568,
+        "sh": 568
+      },
+      "normalBoard": {
+        "season": "Team-Schlange · 2026",
+        "records": []
+      }
+    },
+    "switch": {
+      "testedAt": "2026-11-13T10:07:40.433Z",
+      "errors": [],
+      "missing": [],
+      "score": "2'100",
+      "name": "QA-Labor-56786",
+      "twoLevelsCompleted": true,
+      "pause": true,
+      "retrySaving": true,
+      "crossSessionBoard": true,
+      "settings": [
+        [
+          "music",
+          "false"
+        ],
+        [
+          "sfx",
+          "false"
+        ],
+        [
+          "reduced",
+          "true"
+        ]
+      ],
+      "unlocked": 3,
+      "normalBoard": {
+        "season": "Hoch hinaus · 2026",
+        "records": []
+      }
+    },
+    "lonzacrew": {
+      "testedAt": "2026-11-13T10:21:05.502Z",
+      "errors": [],
+      "missing": [],
+      "result": {
+        "won": true,
+        "score": 5550,
+        "sorted": 30
+      },
+      "loss": {
+        "won": false,
+        "misses": 3
+      },
+      "name": "QA-Lonza-54435",
+      "pause": true,
+      "retrySaving": true,
+      "crossSessionBoard": true,
+      "settings": [
+        [
+          "music",
+          "false"
+        ],
+        [
+          "sfx",
+          "false"
+        ],
+        [
+          "reduced",
+          "true"
+        ]
+      ],
+      "unlocked": 2,
+      "bounds": {
+        "w": 320,
+        "sw": 320,
+        "h": 568,
+        "sh": 568
+      },
+      "normalBoard": {
+        "season": "Lonza Crew · 2026",
+        "records": []
+      }
+    },
+    "bankshot": {
+      "testedAt": "2026-11-13T10:39:19.411Z",
+      "errors": [],
+      "missing": [],
+      "score": 10100,
+      "score2": 9700,
+      "name": "QA-Shot-53142",
+      "trainingWin": true,
+      "pause": true,
+      "saveRetry": true,
+      "crossSessionBoard": true,
+      "stored": {
+        "music": false,
+        "seen": true,
+        "name": "QA-Shot-53142",
+        "lang": "fr",
+        "sound": false,
+        "motion": false,
+        "vibration": true,
+        "records": [
+          {
+            "score": 10100,
+            "stars": 3
+          },
+          {
+            "score": 9700,
+            "stars": 3
+          }
+        ],
+        "unlocked": 2
+      },
+      "bounds": {
+        "w": 320,
+        "sw": 320,
+        "h": 568,
+        "sh": 568
+      },
+      "normalBoard": {
+        "season": "Bank Shot · 2026",
+        "records": []
+      }
+    },
+    "squad": {
+      "testedAt": "2026-11-13T10:51:44.457Z",
+      "errors": [],
+      "missing": [],
+      "result": {
+        "won": true,
+        "score": 308,
+        "moves": 31,
+        "max": 64
+      },
+      "second": {
+        "won": false,
+        "score": 4,
+        "phase": "final"
+      },
+      "name": "QA-Squad-00778",
+      "trainingWin": true,
+      "pause": true,
+      "saveRetry": true,
+      "crossSessionBoard": true,
+      "stored": {
+        "id": "e9c38212-2be7-48fc-8b92-9de1e6e80560",
+        "lang": "fr",
+        "music": false,
+        "sfx": false,
+        "reduced": true,
+        "seen": true,
+        "best": {
+          "1": 308,
+          "2": 4
+        },
+        "unlocked": 2,
+        "name": "QA-Squad-00778"
+      },
+      "bounds": {
+        "w": 320,
+        "sw": 320,
+        "h": 568,
+        "sh": 568
+      },
+      "normalBoard": {
+        "season": "Bank Squad · 2026",
+        "records": []
+      }
+    },
+    "air": {
+      "testedAt": "2026-11-13T11:06:05.639Z",
+      "errors": [],
+      "missing": [],
+      "training": {
+        "mode": "complete",
+        "phase": "complete"
+      },
+      "first": {
+        "mode": "complete",
+        "phase": "complete"
+      },
+      "second": {
+        "mode": "complete",
+        "phase": "complete"
+      },
+      "score": "2'142",
+      "name": "QA-Heli-44639",
+      "pause": true,
+      "saveRetry": true,
+      "crossSessionBoard": true,
+      "settings": [
+        {
+          "id": "music-toggle",
+          "checked": false
+        },
+        {
+          "id": "sfx-toggle",
+          "checked": false
+        },
+        {
+          "id": "reduce-motion",
+          "checked": true
+        },
+        {
+          "id": "high-contrast",
+          "checked": false
+        },
+        {
+          "id": "large-text",
+          "checked": false
+        }
+      ],
+      "bounds": {
+        "w": 320,
+        "sw": 320,
+        "h": 568,
+        "sh": 568
+      },
+      "normalBoard": {
+        "season": "Hover Hero · 2026",
+        "records": []
+      }
+    },
+    "meichtry": {
+      "testedAt": "2026-11-13T11:27:32.714Z",
+      "errors": [],
+      "missing": [],
+      "score": "2'120",
+      "name": "QA-Parkett-48067",
+      "twoLevelsCompleted": true,
+      "placementRemovalHint": true,
+      "pause": true,
+      "retrySaving": true,
+      "crossSessionBoard": true,
+      "settings": [
+        [
+          "music",
+          "false"
+        ],
+        [
+          "sfx",
+          "false"
+        ],
+        [
+          "reduced",
+          "true"
+        ]
+      ],
+      "unlocked": 3,
+      "bounds": {
+        "width": 320,
+        "sw": 320,
+        "height": 568,
+        "sh": 568
+      },
+      "normalBoard": {
+        "season": "Parkett Panic · 2026",
+        "records": []
+      }
+    },
+    "kauwerk": {
+      "testedAt": "2026-11-13T11:39:11.273Z",
+      "errors": [],
+      "missing": [],
+      "name": "QA-Krone-37103",
+      "state": {
+        "players": [
+          "local"
+        ],
+        "score": 750,
+        "hits": 5,
+        "lives": 0,
+        "perfects": 5,
+        "combo": 0,
+        "rush": 2,
+        "attempt": 8,
+        "last": {
+          "quality": "miss",
+          "points": 0,
+          "distance": 0.09460394546293782,
+          "crown": 0.29460394546293783,
+          "target": 0.2,
+          "activated": false,
+          "reason": "timeout",
+          "cleared": false,
+          "clearedLevel": null,
+          "stars": 0,
+          "bonus": 0,
+          "lifeBonus": 0
+        },
+        "level": 2,
+        "startLevel": 1,
+        "levelHits": 0,
+        "levelPerfects": 0,
+        "levelMisses": 3,
+        "completed": false
+      },
+      "training": true,
+      "twoRounds": true,
+      "pause": true,
+      "retry": true,
+      "crossSessionBoard": true,
+      "settings": [
+        [
+          "music",
+          "false"
+        ],
+        [
+          "sound",
+          "false"
+        ],
+        [
+          "motion",
+          "true"
+        ],
+        [
+          "haptics",
+          "true"
+        ],
+        [
+          "contrast",
+          "false"
+        ]
+      ],
+      "bounds": {
+        "w": 320,
+        "sw": 320,
+        "h": 568,
+        "sh": 568
+      },
+      "normalBoard": {
+        "season": "Krone drauf! · 2026",
+        "records": []
+      }
+    },
+    "cellar": {
+      "testedAt": "2026-11-13T16:57:20.123Z",
+      "errors": [],
+      "missing": [],
+      "score": "2'120",
+      "name": "QA-Keller-33265",
+      "twoLevels": true,
+      "touchDragging": true,
+      "undo": true,
+      "hint": true,
+      "pauseRestart": true,
+      "retrySaving": true,
+      "crossSessionBoard": true,
+      "settings": [
+        [
+          "music",
+          "false"
+        ],
+        [
+          "sfx",
+          "false"
+        ],
+        [
+          "reduced",
+          "true"
+        ]
+      ],
+      "unlocked": 3,
+      "bounds": {
+        "w": 320,
+        "sw": 320,
+        "h": 568,
+        "sh": 568
+      },
+      "normalBoard": {
+        "season": "Geheimer Keller · 2026",
+        "records": []
+      }
+    },
+    "cork": {
+      "name": "QA-cork-63141",
+      "saveMessage": "Gespeichert. Dein bester Eintrag: Rang 1.",
+      "retrySaving": true,
+      "crossSessionBoard": true,
+      "reloadVerified": true,
+      "normalBoard": {
+        "season": "Korken-König · 2026",
+        "records": []
+      },
+      "testedAt": "2026-11-13T17:05:09.188Z",
+      "surface": "Public Chromium, real authoritative server and separate-session leaderboard",
+      "errors": [],
+      "trainingCompleted": true,
+      "rounds": [
+        {
+          "shots": 15,
+          "score": 3550,
+          "hits": 14,
+          "bestCombo": 14
+        },
+        {
+          "shots": 15,
+          "score": 3550,
+          "hits": 14,
+          "bestCombo": 14
+        }
+      ],
+      "progress": "2 / 3"
+    },
+    "bell": {
+      "testedAt": "2026-11-13T12:24:42.658Z",
+      "errors": [],
+      "missing": [],
+      "first": {
+        "phase": "won",
+        "score": 11366,
+        "ticks": 3540,
+        "coins": 34
+      },
+      "second": {
+        "phase": "lost",
+        "score": 741,
+        "ticks": 758,
+        "coins": 0
+      },
+      "trainingTouch": true,
+      "pause": true,
+      "retrySaving": true,
+      "crossSessionBoard": true,
+      "settings": {
+        "sound": false,
+        "music": false,
+        "motion": false,
+        "large": false,
+        "ghost": true
+      },
+      "bounds": {
+        "w": 320,
+        "sw": 320,
+        "h": 568,
+        "sh": 568
+      },
+      "normalBoard": {
+        "season": "Cart Clash · 2026",
+        "records": []
+      }
+    },
+    "wallis": {
+      "testedAt": "2026-11-13T12:39:05.731Z",
+      "errors": [],
+      "missing": [],
+      "first": {
+        "hops": 36,
+        "score": 6600,
+        "lives": 3
+      },
+      "loss": 0,
+      "trainingTouch": true,
+      "retrySaving": true,
+      "crossSessionBoard": true,
+      "prefs": {
+        "lang": "fr",
+        "sound": false,
+        "music": false,
+        "motion": true,
+        "contrast": false
+      },
+      "bounds": {
+        "w": 320,
+        "sw": 320,
+        "h": 568,
+        "sh": 568
+      },
+      "normalBoard": {
+        "season": "Wallis Hop · 2026",
+        "records": []
+      }
+    },
+    "saastal": {
+      "testedAt": "2026-11-13T13:00:43.212Z",
+      "errors": [],
+      "missing": [],
+      "training": {
+        "score": 1800,
+        "won": true,
+        "level": 1,
+        "shots": 2
+      },
+      "first": {
+        "score": 1800,
+        "won": true,
+        "level": 1,
+        "shots": 2
+      },
+      "second": {
+        "score": 1800,
+        "won": true,
+        "level": 2,
+        "shots": 2
+      },
+      "loss": {
+        "score": 0,
+        "won": false,
+        "level": 2,
+        "shots": 0
+      },
+      "trainingTouch": true,
+      "pause": true,
+      "retrySaving": true,
+      "crossSessionBoard": true,
+      "prefs": {
+        "music": false,
+        "sfx": false,
+        "reduced": true
+      },
+      "unlocked": 3,
+      "independentMusic": {
+        "musicPaused": false,
+        "music": true,
+        "sfx": false
+      },
+      "bounds": {
+        "w": 320,
+        "sw": 320,
+        "h": 568,
+        "sh": 568
+      },
+      "normalBoard": {
+        "season": "Murmel Mania · 2026",
+        "records": []
+      }
+    },
+    "gondola": {
+      "testedAt": "2026-11-13T13:21:07.239Z",
+      "errors": [],
+      "missing": [],
+      "training": {
+        "delivered": 4,
+        "done": true
+      },
+      "first": {
+        "score": 1355,
+        "time": 180.09999999999405,
+        "lost": 0,
+        "delivered": 81
+      },
+      "loss": {
+        "score": 0,
+        "time": 49.40000000000043,
+        "lost": 6
+      },
+      "trainingTouch": true,
+      "pause": true,
+      "retrySaving": true,
+      "crossSessionBoard": true,
+      "prefs": {
+        "qa:gondola-prefs": "{\"sound\":false,\"music\":false,\"motion\":false,\"large\":false}"
+      },
+      "bounds": {
+        "w": 320,
+        "sw": 320,
+        "h": 568,
+        "sh": 568
+      },
+      "normalBoard": {
+        "season": "Gondola Go · 2026",
+        "records": []
+      }
+    },
+    "night": {
+      "testedAt": "2026-11-13T13:29:43.079Z",
+      "errors": [],
+      "missing": [],
+      "trainingTouch": true,
+      "first": {
+        "status": "won",
+        "score": 3354,
+        "time": 32000.0000000009,
+        "mission": 2,
+        "health": 100,
+        "checkpoint": 1
+      },
+      "second": {
+        "status": "won",
+        "score": 1616,
+        "time": 11649.999999999935,
+        "mission": 2,
+        "health": 100,
+        "checkpoint": 1
+      },
+      "pauseFrozen": true,
+      "retrySaving": true,
+      "crossSessionBoard": true,
+      "prefs": {
+        "qa:night-lang": "\"fr\"",
+        "qa:night-sound": "false",
+        "qa:night-music": "false",
+        "qa:night-motion": "true"
+      },
+      "independentMusic": {
+        "music": true,
+        "sound": false,
+        "active": true
+      },
+      "bounds": {
+        "w": 320,
+        "sw": 320,
+        "h": 568,
+        "sh": 568
+      },
+      "normalBoard": {
+        "season": "117 Night Shift · 2026",
+        "records": []
+      }
+    },
+    "enbag_local": {
+      "testedAt": "2026-11-13T13:41:19.934Z",
+      "testScope": "Local UI with simulated authoritative WebSocket, no public backend verification",
+      "errors": [],
+      "first": {
+        "phase": "won",
+        "score": 2656,
+        "day": 2,
+        "water": 4
+      },
+      "second": {
+        "phase": "won",
+        "score": 2736,
+        "day": 2,
+        "water": 4
+      },
+      "trainingTouch": true,
+      "bounds": {
+        "w": 320,
+        "sw": 320,
+        "h": 568,
+        "sh": 568
+      }
+    },
+    "leuk_local": {
+      "testedAt": "2026-11-13T13:47:52.101Z",
+      "testScope": "Local UI with simulated authoritative WebSocket, no public backend verification",
+      "errors": [],
+      "first": {
+        "phase": "won",
+        "score": 3140,
+        "moves": 12
+      },
+      "second": {
+        "phase": "won",
+        "score": 3020,
+        "moves": 16
+      },
+      "trainingTouch": true,
+      "independentMusic": {
+        "music": true,
+        "sfx": false,
+        "musicPaused": false
+      },
+      "bounds": {
+        "w": 320,
+        "sw": 320,
+        "h": 568,
+        "sh": 568
+      }
+    },
+    "leuk_transfer": {
+      "testedAt": "2026-11-13T13:51:43.481Z",
+      "scope": "Local UI with test profile unlocking mission 5; all pours and transfers via real input",
+      "result": {
+        "phase": "won",
+        "score": 2930,
+        "moves": 19
+      }
+    },
+    "switch_season_check": {
+      "host": "lonza-switch.higgsfield.app",
+      "path": "/",
+      "title": "Lonza Switch – Bring alles in Fluss",
+      "testedAt": "2026-11-13T13:54:12.770Z",
+      "board": {
+        "season": "Lonza Switch · 2026",
+        "records": []
+      }
+    },
+    "crewwork": {
+      "name": "QA-crewwork-41138",
+      "saveMessage": "Gespeichert – dein Rekord ist online sichtbar.",
+      "retrySaving": true,
+      "crossSessionBoard": true,
+      "reloadVerified": true,
+      "normalBoard": {
+        "season": "Crew am Werk · 2026",
+        "records": []
+      },
+      "testedAt": "2026-11-13T17:04:33.938Z",
+      "testScope": "Public Chromium browser; real server; actual touch and mouse input; independent-session persistence",
+      "errors": [],
+      "first": {
+        "phase": "won",
+        "score": 4495,
+        "elapsed": 23,
+        "moves": 9
+      },
+      "second": {
+        "phase": "won",
+        "score": 4425,
+        "elapsed": 23,
+        "moves": 9
+      },
+      "trainingTouch": true,
+      "pauseFrozen": true,
+      "independentMusic": {
+        "music": true,
+        "sfx": false,
+        "musicPaused": false
+      },
+      "bounds": {
+        "w": 320,
+        "sw": 320,
+        "h": 568,
+        "sh": 568
+      }
+    },
+    "bringhen": {
+      "name": "QA-bringhen-06300",
+      "saveMessage": "Gespeichert – dein Rekord ist online sichtbar.",
+      "retrySaving": true,
+      "crossSessionBoard": true,
+      "reloadVerified": true,
+      "normalBoard": {
+        "season": "Bring It! · 2026",
+        "records": []
+      },
+      "testedAt": "2026-11-13T17:05:01.868Z",
+      "testScope": "Public Chromium browser; real server; actual touch and mouse input; independent-session persistence",
+      "errors": [],
+      "missing": [],
+      "trainingTouch": {
+        "delivered": 1,
+        "score": 100,
+        "elapsed": 1.3666666666666667
+      },
+      "delivery": {
+        "delivered": 1,
+        "score": 100,
+        "elapsed": 3.4166666666666594
+      },
+      "first": {
+        "score": 100,
+        "elapsed": 92.01666666666273,
+        "delivered": 1,
+        "frames": 5521
+      },
+      "second": {
+        "score": 0,
+        "elapsed": 90.01666666666284
+      },
+      "pauseFrozen": true,
+      "prefs": {
+        "music": false,
+        "effects": false,
+        "motion": false,
+        "large": false
+      },
+      "independentMusic": {
+        "state": "running",
+        "running": true,
+        "bar": 40,
+        "events": 3341,
+        "music": true,
+        "effects": false
+      },
+      "bounds": {
+        "w": 320,
+        "sw": 320,
+        "h": 568,
+        "sh": 568
+      }
+    },
+    "gletschi": {
+      "name": "QA-gletschi-61732",
+      "saveMessage": "Gespeichert. Dein bester Aufstieg steht in der Bestenliste.",
+      "retrySaving": true,
+      "crossSessionBoard": true,
+      "reloadVerified": true,
+      "normalBoard": {
+        "season": "Gletschi Jump · 2026",
+        "records": []
+      },
+      "testedAt": "2026-11-13T17:03:33.347Z",
+      "testScope": "Public Chromium browser; real server; actual touch and mouse input; independent-session persistence",
+      "intro": {
+        "highest": 3,
+        "score": 510,
+        "lives": 3,
+        "won": true,
+        "time": 4.8333333333333215,
+        "frames": 0
+      },
+      "win": {
+        "highest": 32,
+        "score": 7500,
+        "lives": 3,
+        "won": true,
+        "time": 43.883333333332125,
+        "frames": 2633
+      },
+      "second": {
+        "highest": 32,
+        "score": 7260,
+        "lives": 3,
+        "won": true,
+        "time": 45.399999999998705,
+        "frames": 2724
+      },
+      "pauseFrozen": true,
+      "audio": {
+        "music": true,
+        "effects": false
+      },
+      "prefs": {
+        "sound": false,
+        "music": false,
+        "motion": false
+      },
+      "errors": [],
+      "missing": [],
+      "bounds": {
+        "w": 320,
+        "sw": 320,
+        "h": 568,
+        "sh": 568
+      }
+    },
+    "holz": {
+      "qaName": "QA-Holz-37869",
+      "public": true,
+      "sharedScoresAfterReload": true,
+      "secondSession": true,
+      "retrySaving": true,
+      "normalBoard": {
+        "season": "Holz im Blut · 2026",
+        "records": []
+      },
+      "loss": {
+        "phase": "lost",
+        "checks": 3
+      },
+      "testedAt": "2026-11-13T14:52:21.641Z",
+      "testScope": "Public production in Chromium mobile emulation; actual input and real server scores",
+      "intro": {
+        "phase": "won",
+        "score": 4938,
+        "moves": 2,
+        "stars": 3
+      },
+      "one": {
+        "phase": "won",
+        "score": 4938,
+        "moves": 2,
+        "stars": 3
+      },
+      "two": {
+        "phase": "won",
+        "score": 4903,
+        "moves": 3,
+        "stars": 3
+      },
+      "audio": {
+        "music": true,
+        "effects": false
+      },
+      "prefs": {
+        "music": false,
+        "sfx": false,
+        "motion": false
+      },
+      "errors": [],
+      "missing": [],
+      "bounds": {
+        "w": 320,
+        "sw": 320,
+        "h": 568,
+        "sh": 568
+      }
+    },
+    "ttm": {
+      "name": "QA-ttm-38477",
+      "saveMessage": "Gespeichert. Dein bester Streich steht in der Bestenliste.",
+      "retrySaving": true,
+      "crossSessionBoard": true,
+      "reloadVerified": true,
+      "normalBoard": {
+        "season": "Streichkönig · 2026",
+        "records": []
+      },
+      "testedAt": "2026-11-13T17:02:46.155Z",
+      "testScope": "Public Chromium browser; real server; actual touch and mouse input; independent-session persistence",
+      "intro": {
+        "won": true,
+        "score": 105,
+        "served": 1,
+        "lives": 3,
+        "elapsed": 4.416666666666656,
+        "frames": 0
+      },
+      "first": {
+        "won": true,
+        "score": 450,
+        "served": 4,
+        "lives": 3,
+        "elapsed": 21.416666666666732,
+        "frames": 1285
+      },
+      "second": {
+        "won": true,
+        "score": 450,
+        "served": 4,
+        "lives": 3,
+        "elapsed": 21.433333333333398,
+        "frames": 1286
+      },
+      "pauseFrozen": true,
+      "audio": {
+        "music": true,
+        "effects": false
+      },
+      "prefs": {
+        "sound": false,
+        "music": false,
+        "reduced": true,
+        "contrast": false,
+        "large": false
+      },
+      "errors": [],
+      "missing": [],
+      "bounds": {
+        "w": 320,
+        "sw": 320,
+        "h": 568,
+        "sh": 568
+      }
+    },
+    "scb": {
+      "local": {
+        "testedAt": "2026-11-13T15:07:03.798Z",
+        "testScope": "Local browser input in practice; all 12 challenges and failed round; public campaign leaderboard blocked by deployment review",
+        "wins": [
+          {
+            "level": 1,
+            "score": 1800
+          },
+          {
+            "level": 2,
+            "score": 3600
+          },
+          {
+            "level": 3,
+            "score": 5400
+          },
+          {
+            "level": 4,
+            "score": 7280
+          },
+          {
+            "level": 5,
+            "score": 9160
+          },
+          {
+            "level": 6,
+            "score": 11620
+          },
+          {
+            "level": 7,
+            "score": 13960
+          },
+          {
+            "level": 8,
+            "score": 16080
+          },
+          {
+            "level": 9,
+            "score": 18080
+          },
+          {
+            "level": 10,
+            "score": 19960
+          },
+          {
+            "level": 11,
+            "score": 21960
+          },
+          {
+            "level": 12,
+            "score": 23960
+          }
+        ],
+        "loss": {
+          "phase": "failed",
+          "shots": 0
+        },
+        "errors": []
+      },
+      "publicAccess": false,
+      "blocker": "Automatic IP review rejected SC Bern logo"
+    },
+    "trackLocalFinal": {
+      "testedAt": "2026-11-13T15:17:19.625Z",
+      "testScope": "Local browser actual input with simulated run start; no production access",
+      "win": {
+        "completed": true,
+        "score": 4300,
+        "lives": 3,
+        "level": 4,
+        "frames": 7295
+      },
+      "loss": {
+        "completed": false,
+        "score": 60,
+        "lives": 0
+      },
+      "errors": []
+    },
+    "signal": {
+      "testedAt": "2026-11-13T16:57:21.917Z",
+      "errors": [],
+      "missing": [],
+      "trainingTouch": true,
+      "first": {
+        "score": 3392,
+        "phase": "won",
+        "moves": 6
+      },
+      "second": {
+        "score": 3320,
+        "phase": "won",
+        "moves": 10
+      },
+      "pause": true,
+      "retrySaving": true,
+      "crossSessionBoard": true,
+      "prefs": {
+        "music": false,
+        "sounds": false,
+        "motion": false,
+        "volume": 0.45
+      },
+      "unlocked": 3,
+      "independentMusic": {
+        "music": true,
+        "sfx": false,
+        "musicPaused": false
+      },
+      "bounds": {
+        "w": 320,
+        "sw": 320,
+        "h": 568,
+        "sh": 568
+      },
+      "normalBoard": {
+        "season": "Signal Shift · 2026",
+        "records": []
+      }
+    },
+    "enbag": {
+      "name": "QA-enbag-75994",
+      "saveMessage": "Gespeichert – dein Rekord ist online sichtbar.",
+      "retrySaving": true,
+      "crossSessionBoard": true,
+      "reloadVerified": true,
+      "normalBoard": {
+        "season": "Tal unter Strom · 2026",
+        "records": []
+      },
+      "testedAt": "2026-11-13T17:03:05.606Z",
+      "testScope": "Public Chromium browser; real server; actual touch and mouse input; independent-session persistence",
+      "errors": [],
+      "first": {
+        "phase": "won",
+        "score": 2656,
+        "day": 2,
+        "water": 4
+      },
+      "second": {
+        "phase": "won",
+        "score": 2736,
+        "day": 2,
+        "water": 4
+      },
+      "trainingTouch": true,
+      "bounds": {
+        "w": 320,
+        "sw": 320,
+        "h": 568,
+        "sh": 568
+      }
+    },
+    "leuk": {
+      "name": "QA-leuk-94769",
+      "saveMessage": "Gespeichert – dein Rekord ist online sichtbar.",
+      "retrySaving": true,
+      "crossSessionBoard": true,
+      "reloadVerified": true,
+      "normalBoard": {
+        "season": "Quellenzauber · 2026",
+        "records": []
+      },
+      "testedAt": "2026-11-13T17:03:26.574Z",
+      "testScope": "Public Chromium browser; real server; actual touch and mouse input; independent-session persistence",
+      "errors": [],
+      "first": {
+        "phase": "won",
+        "score": 3140,
+        "moves": 12
+      },
+      "second": {
+        "phase": "won",
+        "score": 3020,
+        "moves": 16
+      },
+      "trainingTouch": true,
+      "independentMusic": {
+        "music": true,
+        "sfx": false,
+        "musicPaused": false
+      },
+      "bounds": {
+        "w": 320,
+        "sw": 320,
+        "h": 568,
+        "sh": 568
+      }
+    }
+  },
+  "rebuiltAccessBlocked": [
+    "scb-ice-breakers"
+  ],
+  "valaiscom": {
+    "rebuilt": true,
+    "deployed": true,
+    "publicAccess": true,
+    "publicTests": "Two actual public levels; online score save with failure/retry, reload and second independent browser context; settings and 320x568 checked."
+  },
+  "rebuiltCount": 28,
+  "report": {
+    "projects": 28,
+    "screens": 84,
+    "publicTested": 25,
+    "loginBlocked": 1,
+    "deploymentRejected": 2,
+    "deploymentPending": 0,
+    "visibilityStatusSuperseded": true
+  },
+  "rebuiltDeployPending": [],
+  "brandPermissionStatement": {
+    "date": "2026-11-13",
+    "text": "Ich habe von den marken die erlaubnis, dass higgsfield diese nutzen kann",
+    "source": "User message in the active task",
+    "writtenBrandOwnerDocumentProvided": false
+  },
+  "releaseBlockers": {
+    "scb-ice-breakers": "User explicitly prohibits feed publication. Remain unlisted; owner-only access desired.",
+    "gornergrat-track-drop": "Deployment review requires verified written authorization from the brand owner; user statement documented.",
+    "sion-rebound": "Deployment rejected after documenting the customer permission statement; review requires written authorization from FC Sion. Previous public version remains available."
+  },
+  "visualReview": {
+    "date": "2026-11-13T17:13:02.998386+00:00",
+    "newPublicGames": [
+      "cellar",
+      "cork",
+      "signal",
+      "enbag",
+      "leuk",
+      "crewwork",
+      "bringhen",
+      "gletschi",
+      "ttm"
+    ],
+    "actualScreenshotContactSheetReviewed": true
+  },
+  "publicationPolicy": {
+    "userInstruction": "Nein, die games niemals im feed veröffentlichen. Nur für mich",
+    "scope": "The 28 games in the active assignment",
+    "feedPublicationAuthorized": false,
+    "requestedVisibility": "Private for the owner, never listed in the community feed",
+    "removalCompleted": false,
+    "blocker": "The Higgsfield connector exposes no website feed-unlisting operation; the browser is not signed in. No further login request was issued after the earlier declined authentication.",
+    "observedAt": "2026-11-13T17:20:44.113640+00:00",
+    "feedListingsStillPresent": 27
+  }
+}

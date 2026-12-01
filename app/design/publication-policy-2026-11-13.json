@@ -1,0 +1,179 @@
+{
+  "userInstruction": "Nein, die games niemals im feed veröffentlichen. Nur für mich",
+  "scope": "The 28 games in the active assignment",
+  "feedPublicationAuthorized": false,
+  "requestedVisibility": "Private for the owner, never listed in the community feed",
+  "removalCompleted": false,
+  "blocker": "The Higgsfield connector exposes no website feed-unlisting operation; the browser is not signed in. No further login request was issued after the earlier declined authentication.",
+  "observedWebsites": [
+    {
+      "website_id": "b063b651-6620-4c4d-b8b3-187677caa2de",
+      "slug": "cina-geheimer-keller",
+      "listed_in_community": true,
+      "marketplace_url": "https://higgsfield.ai/supercomputer/apps/2dad2b6b-5cbf-4af6-897a-9daddbcf5c31/view"
+    },
+    {
+      "website_id": "5001a427-93b9-4081-b57c-adb329d3716f",
+      "slug": "schnuppru-crew-am-werk",
+      "listed_in_community": true,
+      "marketplace_url": "https://higgsfield.ai/supercomputer/apps/a32f3ebc-3ca0-4d12-89d8-c05cf3c1fca5/view"
+    },
+    {
+      "website_id": "5b9686ba-ab0b-47f9-ad38-d2779fa68ac5",
+      "slug": "leukerbad-quellenzauber",
+      "listed_in_community": true,
+      "marketplace_url": "https://higgsfield.ai/supercomputer/apps/5ae43a96-44b0-4f87-be0e-024de6509d31/view"
+    },
+    {
+      "website_id": "71f71850-bbed-4c1c-b933-c7be03bcace2",
+      "slug": "valaiscom-signal-shift",
+      "listed_in_community": true,
+      "marketplace_url": "https://higgsfield.ai/supercomputer/apps/d6027939-7dbb-44fa-9c51-c0f25569117e/view"
+    },
+    {
+      "website_id": "c96ada7a-6201-4af3-b810-95b3270a5b0f",
+      "slug": "enbag-tal-unter-strom",
+      "listed_in_community": true,
+      "marketplace_url": "https://higgsfield.ai/supercomputer/apps/6f7cd727-9650-4726-8829-9da015fa7f12/view"
+    },
+    {
+      "website_id": "59b2ea4e-32ae-4685-9296-e8c56411ffbe",
+      "slug": "sion-rebound",
+      "listed_in_community": true,
+      "marketplace_url": "https://higgsfield.ai/supercomputer/apps/eaa40738-88b6-45f4-b255-e58142e840d2/view"
+    },
+    {
+      "website_id": "0bb70be9-9d6e-4603-bf9d-4dd9f4268e8b",
+      "slug": "gondola-go-zermatt",
+      "listed_in_community": true,
+      "marketplace_url": "https://higgsfield.ai/supercomputer/apps/25c9f547-f98d-48d1-bc25-0680ac22f77d/view"
+    },
+    {
+      "website_id": "3656e31c-bf7b-446e-b23b-7de8aa54cb34",
+      "slug": "gornergrat-track-drop",
+      "listed_in_community": true,
+      "marketplace_url": "https://higgsfield.ai/supercomputer/apps/33a92412-cfcb-471f-9338-fca08bcff69c/view"
+    },
+    {
+      "website_id": "179e9b0b-9abc-44d4-a144-cbb7a6eaa473",
+      "slug": "scb-ice-breakers",
+      "listed_in_community": false,
+      "marketplace_url": null
+    },
+    {
+      "website_id": "2e8c26c8-bfa4-4c11-9902-2f1de8ba3478",
+      "slug": "lonza-crew",
+      "listed_in_community": true,
+      "marketplace_url": "https://higgsfield.ai/supercomputer/apps/30b26e34-1ff7-44f3-9bae-6d2f2e997ee5/view"
+    },
+    {
+      "website_id": "2d51f765-9d34-4ce7-a41a-c2cbc2155dbe",
+      "slug": "bellwald-cart-clash",
+      "listed_in_community": true,
+      "marketplace_url": "https://higgsfield.ai/supercomputer/apps/dc5fd9bb-01cb-4134-a654-0027babbd0a0/view"
+    },
+    {
+      "website_id": "0c5f34e7-97fe-4764-9282-b0173f96b61e",
+      "slug": "murmel-mania-saastal",
+      "listed_in_community": true,
+      "marketplace_url": "https://higgsfield.ai/supercomputer/apps/50d4d55f-0ac4-41f8-9b02-3caf6b9fdcc3/view"
+    },
+    {
+      "website_id": "6eed81ef-dae8-4d3b-9f97-f06ea699cd1c",
+      "slug": "cina-korken-koenig",
+      "listed_in_community": true,
+      "marketplace_url": "https://higgsfield.ai/supercomputer/apps/e3ed9a60-13db-41e6-bfe7-a81dd9411426/view"
+    },
+    {
+      "website_id": "5893c714-5ed0-4aef-a0d7-fa8cc4a0c250",
+      "slug": "bringhen-bring-it",
+      "listed_in_community": true,
+      "marketplace_url": "https://higgsfield.ai/supercomputer/apps/53fc3eb5-388b-49f9-9d09-4ee17e48a3e7/view"
+    },
+    {
+      "website_id": "76a14ccc-c914-47c8-a949-fe3bbda4e8ac",
+      "slug": "gletschi-jump",
+      "listed_in_community": true,
+      "marketplace_url": "https://higgsfield.ai/supercomputer/apps/c63ddc04-5488-4d7b-9dbc-9aa1bc6a789c/view"
+    },
+    {
+      "website_id": "372eab10-f8a3-4a87-8024-4b68cdc6ed16",
+      "slug": "wallis-hop",
+      "listed_in_community": true,
+      "marketplace_url": "https://higgsfield.ai/supercomputer/apps/80e84bee-05aa-4499-a0bb-16789b454cbd/view"
+    },
+    {
+      "website_id": "c53fda79-d616-420b-ac19-d488ab914c38",
+      "slug": "ttm-streichkoenig",
+      "listed_in_community": true,
+      "marketplace_url": "https://higgsfield.ai/supercomputer/apps/c954ff84-47c0-42e6-a1b1-95ec07c37f3a/view"
+    },
+    {
+      "website_id": "21425433-4daf-4a30-84ef-a43e1c160ac3",
+      "slug": "kauwerk-krone-drauf",
+      "listed_in_community": true,
+      "marketplace_url": "https://higgsfield.ai/supercomputer/apps/183eea05-6735-4847-9ac8-f3387c6e7613/view"
+    },
+    {
+      "website_id": "7b58cf98-7df1-477b-95df-593002ca9ae8",
+      "slug": "bank-shot-wallis",
+      "listed_in_community": true,
+      "marketplace_url": "https://higgsfield.ai/supercomputer/apps/21d669b9-a84c-4f65-bd40-2b2a01dfb6da/view"
+    },
+    {
+      "website_id": "11fa22fe-6452-4c40-a8f3-8a0f974744fe",
+      "slug": "holz-im-blut",
+      "listed_in_community": true,
+      "marketplace_url": "https://higgsfield.ai/supercomputer/apps/74fd95e1-8660-4e12-9d5c-8c5770838a63/view"
+    },
+    {
+      "website_id": "0aa593ef-d6a8-48c2-9c77-325b8e5cf0c6",
+      "slug": "dasteam-team-schlange",
+      "listed_in_community": true,
+      "marketplace_url": "https://higgsfield.ai/supercomputer/apps/0a9e94c3-d1be-4e98-abce-6019165c0317/view"
+    },
+    {
+      "website_id": "5ab776e3-46c3-41b3-9e39-24985333e6bd",
+      "slug": "meichtry-parkett-panic",
+      "listed_in_community": true,
+      "marketplace_url": "https://higgsfield.ai/supercomputer/apps/d15f1776-b639-4a53-9686-6133f3bfcb18/view"
+    },
+    {
+      "website_id": "e7572107-9625-4ce7-b069-c877b1f7383b",
+      "slug": "117-deine-schicht",
+      "listed_in_community": true,
+      "marketplace_url": "https://higgsfield.ai/supercomputer/apps/bbfa9581-de0a-48f4-ac17-6e0c237fa939/view"
+    },
+    {
+      "website_id": "da946bb1-e6a6-4246-aa75-42626f09448c",
+      "slug": "bank-squad-wallis",
+      "listed_in_community": true,
+      "marketplace_url": "https://higgsfield.ai/supercomputer/apps/3dc8fc3c-4d03-4226-8ca7-d8796d788d96/view"
+    },
+    {
+      "website_id": "676e2a22-2962-4a3c-bfc0-b7085adfe7f4",
+      "slug": "lonza-switch",
+      "listed_in_community": true,
+      "marketplace_url": "https://higgsfield.ai/supercomputer/apps/1ff669f4-cce9-40c8-9aac-4fa66818ff99/view"
+    },
+    {
+      "website_id": "2d7c63cb-b46f-4d81-9fe2-78b9f8f4afcc",
+      "slug": "hover-hero-air-zermatt",
+      "listed_in_community": true,
+      "marketplace_url": "https://higgsfield.ai/supercomputer/apps/0857404a-20e1-4df2-a5a1-7676635247c8/view"
+    },
+    {
+      "website_id": "dbc1c413-13e5-45bd-8b19-a54bbb027c73",
+      "slug": "shift-happens-dasteam",
+      "listed_in_community": true,
+      "marketplace_url": "https://higgsfield.ai/supercomputer/apps/d0d7062d-d37f-4d59-add8-ddd00b1e1729/view"
+    },
+    {
+      "website_id": "c827cb8e-a55a-4232-9a02-cd75f5302967",
+      "slug": "bauberufe-bau-battle",
+      "listed_in_community": true,
+      "marketplace_url": "https://higgsfield.ai/supercomputer/apps/e084040c-4964-4e4d-ad4a-f443ddcd19bd/view"
+    }
+  ],
+  "observedAt": "2026-11-13T17:20:44.113640+00:00"
+}

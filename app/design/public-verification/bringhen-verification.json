@@ -1,0 +1,56 @@
+{
+  "name": "QA-bringhen-06300",
+  "saveMessage": "Gespeichert – dein Rekord ist online sichtbar.",
+  "retrySaving": true,
+  "crossSessionBoard": true,
+  "reloadVerified": true,
+  "normalBoard": {
+    "season": "Bring It! · 2026",
+    "records": []
+  },
+  "testedAt": "2026-11-13T17:05:01.868Z",
+  "testScope": "Public Chromium browser; real server; actual touch and mouse input; independent-session persistence",
+  "errors": [],
+  "missing": [],
+  "trainingTouch": {
+    "delivered": 1,
+    "score": 100,
+    "elapsed": 1.3666666666666667
+  },
+  "delivery": {
+    "delivered": 1,
+    "score": 100,
+    "elapsed": 3.4166666666666594
+  },
+  "first": {
+    "score": 100,
+    "elapsed": 92.01666666666273,
+    "delivered": 1,
+    "frames": 5521
+  },
+  "second": {
+    "score": 0,
+    "elapsed": 90.01666666666284
+  },
+  "pauseFrozen": true,
+  "prefs": {
+    "music": false,
+    "effects": false,
+    "motion": false,
+    "large": false
+  },
+  "independentMusic": {
+    "state": "running",
+    "running": true,
+    "bar": 40,
+    "events": 3341,
+    "music": true,
+    "effects": false
+  },
+  "bounds": {
+    "w": 320,
+    "sw": 320,
+    "h": 568,
+    "sh": 568
+  }
+}

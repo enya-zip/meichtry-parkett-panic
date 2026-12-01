@@ -1,0 +1,55 @@
+{
+  "name": "QA-gletschi-61732",
+  "saveMessage": "Gespeichert. Dein bester Aufstieg steht in der Bestenliste.",
+  "retrySaving": true,
+  "crossSessionBoard": true,
+  "reloadVerified": true,
+  "normalBoard": {
+    "season": "Gletschi Jump · 2026",
+    "records": []
+  },
+  "testedAt": "2026-11-13T17:03:33.347Z",
+  "testScope": "Public Chromium browser; real server; actual touch and mouse input; independent-session persistence",
+  "intro": {
+    "highest": 3,
+    "score": 510,
+    "lives": 3,
+    "won": true,
+    "time": 4.8333333333333215,
+    "frames": 0
+  },
+  "win": {
+    "highest": 32,
+    "score": 7500,
+    "lives": 3,
+    "won": true,
+    "time": 43.883333333332125,
+    "frames": 2633
+  },
+  "second": {
+    "highest": 32,
+    "score": 7260,
+    "lives": 3,
+    "won": true,
+    "time": 45.399999999998705,
+    "frames": 2724
+  },
+  "pauseFrozen": true,
+  "audio": {
+    "music": true,
+    "effects": false
+  },
+  "prefs": {
+    "sound": false,
+    "music": false,
+    "motion": false
+  },
+  "errors": [],
+  "missing": [],
+  "bounds": {
+    "w": 320,
+    "sw": 320,
+    "h": 568,
+    "sh": 568
+  }
+}

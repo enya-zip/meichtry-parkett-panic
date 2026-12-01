@@ -1,0 +1,57 @@
+{
+  "name": "QA-ttm-38477",
+  "saveMessage": "Gespeichert. Dein bester Streich steht in der Bestenliste.",
+  "retrySaving": true,
+  "crossSessionBoard": true,
+  "reloadVerified": true,
+  "normalBoard": {
+    "season": "Streichkönig · 2026",
+    "records": []
+  },
+  "testedAt": "2026-11-13T17:02:46.155Z",
+  "testScope": "Public Chromium browser; real server; actual touch and mouse input; independent-session persistence",
+  "intro": {
+    "won": true,
+    "score": 105,
+    "served": 1,
+    "lives": 3,
+    "elapsed": 4.416666666666656,
+    "frames": 0
+  },
+  "first": {
+    "won": true,
+    "score": 450,
+    "served": 4,
+    "lives": 3,
+    "elapsed": 21.416666666666732,
+    "frames": 1285
+  },
+  "second": {
+    "won": true,
+    "score": 450,
+    "served": 4,
+    "lives": 3,
+    "elapsed": 21.433333333333398,
+    "frames": 1286
+  },
+  "pauseFrozen": true,
+  "audio": {
+    "music": true,
+    "effects": false
+  },
+  "prefs": {
+    "sound": false,
+    "music": false,
+    "reduced": true,
+    "contrast": false,
+    "large": false
+  },
+  "errors": [],
+  "missing": [],
+  "bounds": {
+    "w": 320,
+    "sw": 320,
+    "h": 568,
+    "sh": 568
+  }
+}

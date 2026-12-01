@@ -1,0 +1,22 @@
+export const T={
+ title:"Parkett Panic",subtitle:"Zeig, was du drauflegst.",intro:"Ein Tap. Ein Brett. Dein Wohngefühl.",
+ start:"Loslegen",how:"So geht’s",again:"Noch eine Runde",next:"Nächster Raum",continue:"Weiterspielen",
+ cut:"JETZT SCHNEIDEN",cat:"KATZE STREICHELN",pause:"Pause",soundOn:"Ton an",soundOff:"Ton aus",
+ room:"Raum",score:"Punkte",best:"Dein Rekord",board:"Dielen",perfect:"PERFEKT!",good:"Sitzt!",
+ miss:"Knapp daneben!",timeout:"Die Möbel warten!",practice:"Gratisversuch vorbei. Jetzt zählt jeder Schnitt.",
+ pet:"Schnurr. Danke!",catHint:"Die Katze liegt im Weg. Kurz streicheln!",waiting:"Einen Moment …",
+ ready:"Tippe, wenn die Schnittlinie im hellen Bereich ist.",practiceHint:"Nur dein allererster Versuch ist gratis. Danach zählt jeder Schnitt.",
+ reveal:"Das ist Wohngefühl.",revealSub:"Boden fertig. Zeit zum Einziehen.",over:"Feierabend!",
+ overSub:"Jedes Brett zählt. Noch eine Runde?",lives:"Leben",bonus:"Raum-Bonus",heart:"+1 LEBEN",
+ helpTitle:"Ein Tap reicht.",help1:"Die Schnittlinie wandert über das Brett.",help2:"Triff den hellen Zielbereich. Die Mitte gibt Extrapunkte.",help3:"Acht Dielen machen einen Raum. Fehlschnitt oder Zeitablauf kostet ein Leben.",
+ help4:"Ab Raum 2 kommt die Katze. Tippe zum Streicheln. Ein Zusatzleben gibt es nach jedem dritten Raum.",help5:"Am Computer: Leertaste zum Schneiden, P für Pause.",
+ safe:"Der allererste Versuch ist gratis. Danach hast du drei Leben.",close:"Verstanden",combo:"KOMBO",level:"Schwierigkeit",
+ share:"Ergebnis teilen",copied:"Link kopiert",bestLabel:"Rekord auf diesem Gerät",web:"Mehr Wohngefühl entdecken",
+ connection:"Verbindung wird wiederhergestellt.",offline:"Du spielst lokal auf diesem Gerät.",resume:"Deine Runde wartet.",
+ rooms:["Wohnzimmer","Alpenchalet","City Loft","Hotelsuite","Atelier","Gartenwohnung"],
+ woods:["Eiche natur","Eiche geräuchert","Esche hell","Nussbaum","Eiche warm","Ahorn"],
+ tips:["Triff die Mitte für eine perfekte Serie.","Acht Dielen. Ein neues Zuhause.","Kurzer Tap genügt.","Jeder dritte fertige Raum schenkt dir ein Leben."],
+ footer:"Ein Spiel von MEICHTRY wohngefühl",muted:"Musik und Spieltöne",reduced:"Weniger Bewegung",
+ statsPerfect:"Perfekte Schnitte",statsRooms:"Räume fertig",statsCombo:"Beste Kombo",
+ sceneCaption:"Vom ersten Brett zum Lieblingsplatz.",helpButton:"Spiel erklären",returnHome:"Zur Startseite"
+};

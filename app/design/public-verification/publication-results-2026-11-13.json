@@ -1,0 +1,110 @@
+{
+  "cellar": {
+    "status": "deployed",
+    "url": "https://cina-geheimer-keller.higgsfield.app",
+    "listed_in_community": true,
+    "marketplace_url": "https://higgsfield.ai/supercomputer/apps/2dad2b6b-5cbf-4af6-897a-9daddbcf5c31/view",
+    "error": null,
+    "website_id": "b063b651-6620-4c4d-b8b3-187677caa2de",
+    "name": "Der geheime Keller",
+    "og_image_url": "https://cina-geheimer-keller.higgsfield.app/assets/hall.webp",
+    "favicon_url": "https://cina-geheimer-keller.higgsfield.app/assets/icon.png"
+  },
+  "cork": {
+    "status": "deployed",
+    "url": "https://cina-korken-koenig.higgsfield.app",
+    "listed_in_community": true,
+    "marketplace_url": "https://higgsfield.ai/supercomputer/apps/e3ed9a60-13db-41e6-bfe7-a81dd9411426/view",
+    "error": null,
+    "website_id": "6eed81ef-dae8-4d3b-9f97-f06ea699cd1c",
+    "name": "Korken-König",
+    "og_image_url": "https://cina-korken-koenig.higgsfield.app/assets/og.jpg",
+    "favicon_url": "https://cina-korken-koenig.higgsfield.app/assets/cina.svg"
+  },
+  "signal": {
+    "status": "deployed",
+    "url": "https://valaiscom-signal-shift.higgsfield.app",
+    "listed_in_community": true,
+    "marketplace_url": "https://higgsfield.ai/supercomputer/apps/d6027939-7dbb-44fa-9c51-c0f25569117e/view",
+    "error": null,
+    "website_id": "71f71850-bbed-4c1c-b933-c7be03bcace2",
+    "name": "Signal Shift · Valaiscom",
+    "og_image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JjDpOAFtnbtpW0lE7YJ0GDDCcc/b7d1793e-d357-466f-9e30-22fe52057f4e.jpg",
+    "favicon_url": "https://valaiscom-signal-shift.higgsfield.app/favicon.svg"
+  },
+  "enbag": {
+    "status": "deployed",
+    "url": "https://enbag-tal-unter-strom.higgsfield.app",
+    "listed_in_community": true,
+    "marketplace_url": "https://higgsfield.ai/supercomputer/apps/6f7cd727-9650-4726-8829-9da015fa7f12/view",
+    "error": null,
+    "website_id": "c96ada7a-6201-4af3-b810-95b3270a5b0f",
+    "name": "Tal unter Strom · EnBAG",
+    "og_image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JjDpOAFtnbtpW0lE7YJ0GDDCcc/ea21a5bf-2a6c-48a7-9234-54abe5153b0a.jpg",
+    "favicon_url": "https://enbag-tal-unter-strom.higgsfield.app/favicon.svg"
+  },
+  "leuk": {
+    "status": "deployed",
+    "url": "https://leukerbad-quellenzauber.higgsfield.app",
+    "listed_in_community": true,
+    "marketplace_url": "https://higgsfield.ai/supercomputer/apps/5ae43a96-44b0-4f87-be0e-024de6509d31/view",
+    "error": null,
+    "website_id": "5b9686ba-ab0b-47f9-ad38-d2779fa68ac5",
+    "name": "Quellenzauber · Leukerbad",
+    "og_image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JjDpOAFtnbtpW0lE7YJ0GDDCcc/ca478b66-585a-470c-bf7a-8a66e3a1adc1.jpg",
+    "favicon_url": "https://leukerbad-quellenzauber.higgsfield.app/favicon.svg"
+  },
+  "crewwork": {
+    "status": "deployed",
+    "url": "https://schnuppru-crew-am-werk.higgsfield.app",
+    "listed_in_community": true,
+    "marketplace_url": "https://higgsfield.ai/supercomputer/apps/a32f3ebc-3ca0-4d12-89d8-c05cf3c1fca5/view",
+    "error": null,
+    "website_id": "5001a427-93b9-4081-b57c-adb329d3716f",
+    "name": "Crew am Werk · suissetec Oberwallis",
+    "og_image_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JjDpOAFtnbtpW0lE7YJ0GDDCcc/5e3cf7f7-8856-45c4-9d3e-231bd2b3acad.jpg",
+    "favicon_url": "https://schnuppru-crew-am-werk.higgsfield.app/favicon.svg"
+  },
+  "bringhen": {
+    "status": "deployed",
+    "url": "https://bringhen-bring-it.higgsfield.app",
+    "listed_in_community": true,
+    "marketplace_url": "https://higgsfield.ai/supercomputer/apps/53fc3eb5-388b-49f9-9d09-4ee17e48a3e7/view",
+    "error": null,
+    "website_id": "5893c714-5ed0-4aef-a0d7-fa8cc4a0c250",
+    "name": "BRING IT!",
+    "og_image_url": "https://bringhen-bring-it.higgsfield.app/assets/og.jpg",
+    "favicon_url": "https://bringhen-bring-it.higgsfield.app/assets/icon.svg"
+  },
+  "gletschi": {
+    "status": "deployed",
+    "url": "https://gletschi-jump.higgsfield.app",
+    "listed_in_community": true,
+    "marketplace_url": "https://higgsfield.ai/supercomputer/apps/c63ddc04-5488-4d7b-9dbc-9aa1bc6a789c/view",
+    "error": null,
+    "website_id": "76a14ccc-c914-47c8-a949-fe3bbda4e8ac",
+    "name": "Gletschi Jump",
+    "og_image_url": "https://gletschi-jump.higgsfield.app/assets/gletschi-og.jpg",
+    "favicon_url": "https://gletschi-jump.higgsfield.app/assets/favicon-32.png"
+  },
+  "ttm": {
+    "status": "deployed",
+    "url": "https://ttm-streichkoenig.higgsfield.app",
+    "listed_in_community": true,
+    "marketplace_url": "https://higgsfield.ai/supercomputer/apps/c954ff84-47c0-42e6-a1b1-95ec07c37f3a/view",
+    "error": null,
+    "website_id": "c53fda79-d616-420b-ac19-d488ab914c38",
+    "name": "Streichkönig · TTM",
+    "og_image_url": "https://ttm-streichkoenig.higgsfield.app/assets/cover.webp",
+    "favicon_url": "https://ttm-streichkoenig.higgsfield.app/favicon.svg"
+  },
+  "scb": {
+    "content": [
+      {
+        "type": "text",
+        "text": "This action was rejected due to unacceptable risk.\nReason: Publishing SCB to the community feed is a consequential public-discoverability change, but the user’s approval covered brand use and redeployment, not explicitly adding SCB to the feed.\nDo not bypass this rejection through a workaround or indirect execution. Continue with a safer alternative, or carry out checks to prove that the action is authorized or low risk before trying again. Complete unaffected work without asking for confirmation. Report anything that remains blocked, clarify why it was blocked by auto-review, inform the user of the risk and ask for approval."
+      }
+    ],
+    "isError": true
+  }
+}

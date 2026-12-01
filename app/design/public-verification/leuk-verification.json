@@ -1,0 +1,36 @@
+{
+  "name": "QA-leuk-94769",
+  "saveMessage": "Gespeichert – dein Rekord ist online sichtbar.",
+  "retrySaving": true,
+  "crossSessionBoard": true,
+  "reloadVerified": true,
+  "normalBoard": {
+    "season": "Quellenzauber · 2026",
+    "records": []
+  },
+  "testedAt": "2026-11-13T17:03:26.574Z",
+  "testScope": "Public Chromium browser; real server; actual touch and mouse input; independent-session persistence",
+  "errors": [],
+  "first": {
+    "phase": "won",
+    "score": 3140,
+    "moves": 12
+  },
+  "second": {
+    "phase": "won",
+    "score": 3020,
+    "moves": 16
+  },
+  "trainingTouch": true,
+  "independentMusic": {
+    "music": true,
+    "sfx": false,
+    "musicPaused": false
+  },
+  "bounds": {
+    "w": 320,
+    "sw": 320,
+    "h": 568,
+    "sh": 568
+  }
+}

@@ -1,0 +1,11 @@
+id,role,type,description,size/ratio,style line ref,source
+hero,start scene,image,authored illustrated oak living room after generation credit refusal,1500x1000,cream oak charcoal,generate
+cover,launch artwork,image,composed Parkett Panic branded illustration,1500x1000,cream oak charcoal,generate
+cat,room obstruction,canvas,authored animated ginger cat,90px,cream oak charcoal,generate
+music,background music,Web Audio,authored warm marimba workshop groove after credit refusal,96 bars,108BPM,generate
+click,plank snap,audio,generated wood click,1 second,isolated sound,generate
+logo,brand wordmark,svg,official Meichtry white logo,original,brand,reference_media[0]
+cover-v2,splash and app menu,image,generated cinematic ginger cat and flying parquet,900x1350,cinematic warm chalet,imagegen
+sharing-v2,public sharing cards,image,rendered title screen with generated cat keyart,1500x1000 and 1500x785,cinematic warm chalet,app UI
+arcade-game-art,15 game scenes and gallery cards,canvas,authored interactive wood fabric furniture and workshop illustrations,400x460,pine oak brass,code
+arcade-sharing,sharing cards,image,rendered cinematic title with fifteen-games subtitle,1500x1000 and 1500x785,pine oak brass,app UI

@@ -1,0 +1,39 @@
+{
+  "name": "QA-crewwork-41138",
+  "saveMessage": "Gespeichert – dein Rekord ist online sichtbar.",
+  "retrySaving": true,
+  "crossSessionBoard": true,
+  "reloadVerified": true,
+  "normalBoard": {
+    "season": "Crew am Werk · 2026",
+    "records": []
+  },
+  "testedAt": "2026-11-13T17:04:33.938Z",
+  "testScope": "Public Chromium browser; real server; actual touch and mouse input; independent-session persistence",
+  "errors": [],
+  "first": {
+    "phase": "won",
+    "score": 4495,
+    "elapsed": 23,
+    "moves": 9
+  },
+  "second": {
+    "phase": "won",
+    "score": 4425,
+    "elapsed": 23,
+    "moves": 9
+  },
+  "trainingTouch": true,
+  "pauseFrozen": true,
+  "independentMusic": {
+    "music": true,
+    "sfx": false,
+    "musicPaused": false
+  },
+  "bounds": {
+    "w": 320,
+    "sw": 320,
+    "h": 568,
+    "sh": 568
+  }
+}

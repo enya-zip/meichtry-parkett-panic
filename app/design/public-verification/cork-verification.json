@@ -1,0 +1,30 @@
+{
+  "name": "QA-cork-63141",
+  "saveMessage": "Gespeichert. Dein bester Eintrag: Rang 1.",
+  "retrySaving": true,
+  "crossSessionBoard": true,
+  "reloadVerified": true,
+  "normalBoard": {
+    "season": "Korken-König · 2026",
+    "records": []
+  },
+  "testedAt": "2026-11-13T17:05:09.188Z",
+  "surface": "Public Chromium, real authoritative server and separate-session leaderboard",
+  "errors": [],
+  "trainingCompleted": true,
+  "rounds": [
+    {
+      "shots": 15,
+      "score": 3550,
+      "hits": 14,
+      "bestCombo": 14
+    },
+    {
+      "shots": 15,
+      "score": 3550,
+      "hits": 14,
+      "bestCombo": 14
+    }
+  ],
+  "progress": "2 / 3"
+}

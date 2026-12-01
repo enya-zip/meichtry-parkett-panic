@@ -1,0 +1,30 @@
+{
+  "updatedAt": "2026-11-13",
+  "sion": {
+    "slug": "sion-rebound",
+    "production": {
+      "status": "failed",
+      "url": null,
+      "error": "Deploy blocked: the code scan flagged this commit before it reached production.\n\n- [high/ip] app/public/assets/club.svg: The app uses the registered trademarked FC Sion club crest and brand identity without demonstrated written authorization from FC Sion. The only record provided is a customer's self-reported verbal claim of permission, which does not constitute valid, documented authorization for public distribution of the branded assets. This is unauthorized use of a third party's intellectual property.\n\nFix the flagged code and deploy again."
+    },
+    "listed_in_community": true,
+    "marketplace_url": "https://higgsfield.ai/supercomputer/apps/eaa40738-88b6-45f4-b255-e58142e840d2/view",
+    "submitted_to_contest": false,
+    "contest_urls": []
+  },
+  "scbFeedPublication": {
+    "content": [
+      {
+        "type": "text",
+        "text": "This action was rejected due to unacceptable risk.\nReason: Publishing SCB to the community feed is a consequential public-discoverability change, but the user’s approval covered brand use and redeployment, not explicitly adding SCB to the feed.\nDo not bypass this rejection through a workaround or indirect execution. Continue with a safer alternative, or carry out checks to prove that the action is authorized or low risk before trying again. Complete unaffected work without asking for confirmation. Report anything that remains blocked, clarify why it was blocked by auto-review, inform the user of the risk and ask for approval."
+      }
+    ],
+    "isError": true
+  },
+  "gornergrat": {
+    "status": "failed",
+    "url": null,
+    "error": "Deploy blocked: the code scan flagged this commit before it reached production.\n\n- [high/ip] app/public/assets/gornergrat.svg: The app reproduces and uses the distinctive registered trademark of Gornergrat Bahn to imply official affiliation, without verified written authorization from the brand owner. This constitutes unauthorized use of third-party intellectual property, and matches the prior deployment rejection documented in the repository.\n\nFix the flagged code and deploy again.",
+    "website_id": "3656e31c-bf7b-446e-b23b-7de8aa54cb34"
+  }
+}

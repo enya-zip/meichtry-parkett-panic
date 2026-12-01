@@ -1,0 +1,39 @@
+{
+  "testedAt": "2026-11-13T16:57:20.123Z",
+  "errors": [],
+  "missing": [],
+  "score": "2'120",
+  "name": "QA-Keller-33265",
+  "twoLevels": true,
+  "touchDragging": true,
+  "undo": true,
+  "hint": true,
+  "pauseRestart": true,
+  "retrySaving": true,
+  "crossSessionBoard": true,
+  "settings": [
+    [
+      "music",
+      "false"
+    ],
+    [
+      "sfx",
+      "false"
+    ],
+    [
+      "reduced",
+      "true"
+    ]
+  ],
+  "unlocked": 3,
+  "bounds": {
+    "w": 320,
+    "sw": 320,
+    "h": 568,
+    "sh": 568
+  },
+  "normalBoard": {
+    "season": "Geheimer Keller · 2026",
+    "records": []
+  }
+}
