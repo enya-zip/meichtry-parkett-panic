@@ -1,0 +1,17 @@
+{
+  "name": "Parkett Panic",
+  "short_name": "Parkett Panic",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#17251f",
+  "theme_color": "#17251f",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
